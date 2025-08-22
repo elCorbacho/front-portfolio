@@ -11,6 +11,7 @@ function App() {
   return (
     <>
       <ResponsiveAppBar />
+      
       <nav className="navbar">
         <div className="navbar-logo">
           <a href="/">
